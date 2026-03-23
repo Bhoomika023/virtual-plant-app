@@ -1,16 +1,42 @@
-# React + Vite
+# 🌱 Virtual Plant – Gamified Productivity App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An interactive productivity web application built using React that helps users stay consistent with their daily tasks by growing a virtual plant.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+* 🌱 Plant grows as you complete tasks
+* 📝 Task management with categories (Work, Study, Health, Fun)
+* ⏱️ Pomodoro focus timer with rewards
+* 🌤️ Weather-based dynamic UI
+* 📊 Weekly progress tracking
+* 🏆 Achievements & streak system
+* 💧 Watering system for plant care
+* 💾 Data persistence using localStorage
+* 🎨 Smooth animations and interactive UI
 
-## React Compiler
+## 🛠️ Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* React (Frontend)
+* Vite (Build tool)
+* JavaScript
+* CSS
 
-## Expanding the ESLint configuration
+## 🌐 Live Demo
+https://virtual-plant-app.vercel.app/
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 💻 Installation
+
+```bash
+git clone https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
+cd YOUR_REPO_NAME
+npm install
+npm run dev
+```
+
+## 🎯 Purpose
+
+This project demonstrates frontend development skills including state management, UI/UX design, and building interactive user experiences using React.
+
+---
+
+✨ Made with creativity and consistency
