@@ -24,15 +24,6 @@ An interactive productivity web application built using React that helps users s
 ## 🌐 Live Demo
 https://virtual-plant-app.vercel.app/
 
-## 💻 Installation
-
-```bash
-git clone https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
-cd YOUR_REPO_NAME
-npm install
-npm run dev
-```
-
 ## 🎯 Purpose
 
 This project demonstrates frontend development skills including state management, UI/UX design, and building interactive user experiences using React.
